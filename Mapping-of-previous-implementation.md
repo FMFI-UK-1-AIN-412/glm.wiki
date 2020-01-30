@@ -3,7 +3,7 @@
 [ ] push new branch to student repositories <br />
 [X] pull student merge requests for review <br />
 [X] comment on merge requests <br />
-[ ] close merge requests <br />
+[ ] merge pull request <br />
 [ ] push grade to student repository <br />
 [ ] create report for student <br />
 [ ] import grades from csv <br />
