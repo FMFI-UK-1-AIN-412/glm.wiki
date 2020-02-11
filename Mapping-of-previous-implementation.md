@@ -1,4 +1,4 @@
-[ ] create student repository from template <br />
+[X] create student repository from template <br />
 [X] delete student repository <br />
 [ ] push new branch to student repositories <br />
 [X] pull student merge requests for review <br />
